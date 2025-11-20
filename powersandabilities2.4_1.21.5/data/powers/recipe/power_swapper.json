@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BNB",
+    "LSL",
+    "BHB"
+  ],
+  "key": {
+    "B": [
+      "minecraft:experience_bottle"
+    ],
+    "N": [
+      "minecraft:netherite_ingot"
+    ],
+    "L": [
+      "minecraft:diamond"
+    ],
+    "S": [
+      "minecraft:netherite_sword"
+    ],
+    "H": [
+      "minecraft:heavy_core"
+    ]
+  },
+  "result": {
+    "id": "minecraft:stone_sword",
+    "components": {
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "power_swapper_bonus_damage",
+          "amount": 8,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:unbreakable": {},
+      "minecraft:item_name": {
+        "text": "The Power Swapper",
+        "color": "dark_purple",
+        "italic": true
+      },
+      "minecraft:lore": [
+        {
+          "text": "Swaps your ability with your victim",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "minecraft:custom_data": {
+        "power_swapper": true
+      }
+    },
+    "count": 1
+  }
+}

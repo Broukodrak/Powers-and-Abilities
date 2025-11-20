@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "hit_entity": {
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  }
+}
+
